@@ -111,25 +111,34 @@ def iban_ok(raw):
     return int("".join(str(int(c, 36)) for c in moved)) % 97 == 1
 
 
-def pattern_kinds(text):
-    kinds = []
-    for m in EMAIL.finditer(text):
-        if not (SAFE_EMAIL_DOMAIN.search(m.group(2)) or SAFE_EMAIL_USER.match(m.group(1))):
-            kinds.append("an email address")
-            break
-    if PHONE.search(text):
-        kinds.append("a phone number")
-    if SSN.search(text):
-        kinds.append("a US Social Security number")
-    if any(luhn(d) for d in (re.sub(r"\D", "", m.group()) for m in CARD.finditer(text)) if 13 <= len(d) <= 19):
-        kinds.append("a card number")
-    if any(iban_ok(m.group()) for m in IBAN.finditer(text)):
-        kinds.append("a bank account number (IBAN)")
-    if PASSPORT.search(text):
-        kinds.append("a passport number")
-    if SECRETS.search(text):
-        kinds.append("a secret such as an API key or token")
-    return kinds
+def card_ok(raw):
+    digits = re.sub(r"\D", "", raw)
+    return 13 <= len(digits) <= 19 and luhn(digits)
+
+
+def mask(secret):
+    # A prompt can end up in a log, so a secret never shows in full.
+    return f"{secret[:6]}... ({len(secret)} characters)"
+
+
+def shown(values):
+    unique = list(dict.fromkeys(values))
+    more = f" and {len(unique) - 3} more" if len(unique) > 3 else ""
+    return ", ".join(unique[:3]) + more
+
+
+def pattern_hits(text):
+    found = [
+        ("an email address", [m.group() for m in EMAIL.finditer(text)
+                              if not (SAFE_EMAIL_DOMAIN.search(m.group(2)) or SAFE_EMAIL_USER.match(m.group(1)))]),
+        ("a phone number", [m.group() for m in PHONE.finditer(text)]),
+        ("a US Social Security number", [m.group() for m in SSN.finditer(text)]),
+        ("a card number", [m.group() for m in CARD.finditer(text) if card_ok(m.group())]),
+        ("a bank account number (IBAN)", [m.group() for m in IBAN.finditer(text) if iban_ok(m.group())]),
+        ("a passport number", [m.group(1) for m in PASSPORT.finditer(text)]),
+        ("a secret such as an API key or token", [mask(m.group()) for m in SECRETS.finditer(text)]),
+    ]
+    return [f"{kind} [{shown(values)}]" for kind, values in found if values]
 
 
 def is_outbound(tool, tool_input):
@@ -155,14 +164,14 @@ def decide(event):
         cwd = Path(event.get("cwd", "") or ".").resolve()
         in_ask_dir = any(cwd == d or d in cwd.parents for d in ask_dirs)
         if in_ask_dir or tool.startswith(OWN_ACCOUNT_PREFIXES):
-            return "ask", (f"Privacy guard: this {tool} call contains {len(hits)} term(s) from private-terms.txt. "
-                           "Confirm only if this folder or your own account needs it.")
+            return "ask", (f"Privacy guard: this {tool} call contains {len(hits)} term(s) from private-terms.txt "
+                           f"[{shown(hits)}]. Confirm only if this folder or your own account needs it.")
         return "deny", (f"Privacy guard: this {tool} call contains {len(hits)} term(s) from private-terms.txt. "
                         "Remove the personal information, or use abc@example.com for a contact email.")
-    kinds = pattern_kinds(text)
-    if kinds:
-        return "ask", (f"Privacy guard: this {tool} call seems to contain {', '.join(kinds)}. "
-                       "Confirm only if the data is not personal or secret, or if the call needs it.")
+    found = pattern_hits(text)
+    if found:
+        return "ask", (f"Privacy guard: this {tool} call seems to contain {'; '.join(found)}."
+                       " Confirm only if the data is not personal or secret, or if the call needs it.")
     return None
 
 
