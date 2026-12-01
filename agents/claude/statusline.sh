@@ -54,7 +54,7 @@ start=$(cd "${project_dir:-$cwd}" 2>/dev/null && pwd -P)
 d="$start"
 while [ -n "$d" ] && [ "$d" != / ] && [ "$d" != "$user_home" ]; do
   # With a home, whystack keeps the state in its projects/ folder. Without one, in the older use/ folder.
-  if [ -d "$whystack_home/roles" ]; then
+  if [ -d "$whystack_home/stack/roles" ]; then
     applied="$whystack_home/projects/$(printf '%s' "$d" | tr '/' '-')-$(printf '%s' "$d" | cksum | cut -d ' ' -f 1)/name"
   else
     applied="${XDG_STATE_HOME:-$HOME/.local/state}/whystack/use/$(printf '%s' "$d" | tr '/' '_')/name"
