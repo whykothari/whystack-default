@@ -8,5 +8,14 @@
     "url": "https://github.com/whykothari"
   },
   "repository": "https://github.com/whykothari/whystack-default",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "google",
+    "files"
+  ],
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "tool"
+    }
+  }
 }

@@ -14,5 +14,10 @@
       "description": "The small model that confirms a reply really asks you to decide something.",
       "default": "haiku"
     }
+  },
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
   }
 }

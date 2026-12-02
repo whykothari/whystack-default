@@ -20,5 +20,10 @@
       "description": "How many pinned diagrams the pane keeps, newest first",
       "default": 5
     }
+  },
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
   }
 }

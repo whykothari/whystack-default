@@ -12,5 +12,10 @@
   ],
   "types": "./types/index.d.ts",
   "repository": "https://github.com/whykothari/whystack-default",
-  "license": "MIT"
+  "license": "MIT",
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
+  }
 }
