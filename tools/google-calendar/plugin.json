@@ -9,10 +9,6 @@
   },
   "repository": "https://github.com/whykothari/whystack-default",
   "license": "MIT",
-  "keywords": [
-    "google",
-    "calendar"
-  ],
   "extensions": {
     "com.whykothari.whystack": {
       "plugin-type": "tool"
