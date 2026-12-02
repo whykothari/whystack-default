@@ -11,5 +11,10 @@
     "review"
   ],
   "repository": "https://github.com/whykothari/whystack-default",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
+  }
 }

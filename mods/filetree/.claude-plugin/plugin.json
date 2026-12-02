@@ -64,5 +64,10 @@
       "default": ""
     }
   },
-  "license": "MIT"
+  "license": "MIT",
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
+  }
 }
