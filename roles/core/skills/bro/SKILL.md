@@ -17,22 +17,22 @@ Say your replies again as one big picture. The picture replaces the words. It do
 
 ## Words
 
-- Put the one thing I must know or do first.
+- Put the one thing I must know first.
 - Use plain words, the way one person talks to another. Give the full form of each abbreviation, or drop it.
 - Use no internal process terms, such as gate, waiver or offset.
-- Keep every fact, number, path, and command that I need. Copy names, numbers, paths, and commands exactly. Add no new facts. Drop reasons that change nothing.
+- Keep every fact that I need. Copy names, numbers, paths, and commands exactly. Add no new facts. Drop reasons and finished details that change nothing.
 - Keep the active output style.
 
 ## What goes in the picture
 
-- Use 2 to 6 cards. With many topics, give each topic one card and drop finished details that change nothing. Give each card a title of 2 to 4 words and at most 3 lines of 8 words or fewer.
+- Use 2 to 6 cards. With many topics, give each topic one card. Give each card a title of 2 to 4 words and at most 3 lines of 8 words or fewer.
 - Give each card one tone, with one colour per tone:
   - done (green): finished.
   - open (yellow): not done.
   - next (blue): what I must do or decide.
   - warn (red): a risk or an error.
   - info (gray): a fact.
-- Put a question or a step for me in one next card, last. State my step in plain words.
+- Put a question or a step for me in one next card, last.
 - When the reply holds a flow, an order, or a structure, draw that shape instead of cards: boxes and arrows, a tree, or before and after.
 - Link to a visual result, such as a page or a file. Do not describe it in words.
 - If a reply held a picture already, merge its content with the text into the one picture.
