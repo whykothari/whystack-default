@@ -1,5 +1,8 @@
-# The engineering role. A sub-role file overrides each key it sets. Lists replace, except inherit, which adds up.
+# The engineering role. A sub-role file overrides each key it sets. Lists replace, except inherit, skills, and mcp, which add up.
 
 # The plugins that this mode turns on with the role: tools, and other roles or sub-roles.
 # whystack writes them as the dependencies of the role in .claude-plugin/marketplace.json.
 inherit = ["apify", "context7", "excalidraw", "figma", "gmail", "google-calendar", "google-docs", "google-drive", "google-sheets", "granola", "infisical-docs", "lucid", "openai-docs", "shopify", "slack", "tldraw"]
+
+# The skills of this mode, by name in skills-registry/. whystack copies them into the role plugin.
+skills = ["benchmark-checklist", "blast-radius", "brainstorming", "delete-comment", "engineering", "git-guardrails-claude-code", "pr", "research", "side-session-loop", "tdd", "technical-writing", "to-spec", "why-mode", "wizard"]

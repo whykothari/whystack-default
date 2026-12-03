@@ -1,5 +1,8 @@
-# The marketing role. A sub-role file overrides each key it sets. Lists replace, except inherit, which adds up.
+# The marketing role. A sub-role file overrides each key it sets. Lists replace, except inherit, skills, and mcp, which add up.
 
 # The plugins that this mode turns on with the role: tools, and other roles or sub-roles.
 # whystack writes them as the dependencies of the role in .claude-plugin/marketplace.json.
 inherit = ["apify", "canva", "dataforseo", "gmail", "google-calendar", "google-docs", "google-drive", "google-sheets", "google-slides", "granola", "higgsfield", "moodys", "shopify", "slack"]
+
+# The skills of this mode, by name in skills-registry/. whystack copies them into the role plugin.
+skills = ["marketing", "logo"]

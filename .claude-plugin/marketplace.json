@@ -10,15 +10,13 @@
       "name": "whystack",
       "source": "./roles/core",
       "description": "Shared skills for every whystack role: research, grilling, writing, and evals.",
-      "strict": false,
-      "mcpServers": "./mcp.json"
+      "strict": false
     },
     {
       "name": "design",
       "source": "./roles/design",
       "description": "The design role: router and UI-UX designer, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
       "dependencies": [
         "pen-design",
         "blender",
@@ -43,7 +41,6 @@
       "source": "./roles/engineering",
       "description": "The engineering role: router, software engineer, and blast-radius, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
       "dependencies": [
         "apify",
         "context7",
@@ -68,7 +65,6 @@
       "source": "./roles/marketing",
       "description": "The marketing role: router, CMO, copywriter, and SEO/AEO/GEO analyst, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
       "dependencies": [
         "apify",
         "canva",

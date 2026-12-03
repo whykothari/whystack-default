@@ -10,3 +10,6 @@ projects/
 # Plugin build output
 node_modules/
 mods/*/.claude-plugin/types/
+
+# whystack link copies the skills that each role lists from skills-registry/ into its plugin.
+roles/*/skills/

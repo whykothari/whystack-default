@@ -1,0 +1,4 @@
+# Core: every project gets it. Its lists add to the lists of each role.
+
+# The core skills, by name in skills-registry/. whystack links them for the whole computer.
+skills = ["automate-me", "bro", "correct", "eval", "find-skills", "grill-me", "grilling", "handoff", "how", "humanizer", "in-your-own-words", "ketchup", "lingo", "reflect", "show-me-your-work", "teach", "unslop", "why"]

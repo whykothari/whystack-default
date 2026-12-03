@@ -13,7 +13,7 @@ Turn my working habits into instructions that agents follow. This skill runs the
 ## Where rules go
 
 - **`~/.agents/AGENTS.md`.** My profile. Claude Code and Codex load it in every session. Put a rule here only if it applies to almost every task and fits in one or two lines. Keep the file short.
-- **The `why-mode` skill** (`roles/engineering/skills/why-mode/` in whystack-default). Longer rules that apply only to some work, such as subagent habits, principles, or playbooks. Agents load it when I call it.
+- **The `why-mode` skill** (`skills-registry/why-mode/` in whystack-default, listed by the engineering role). Longer rules that apply only to some work, such as subagent habits, principles, or playbooks. Agents load it when I call it.
 
 Both files are in the repo `whykothari/whystack-default`. Put no customer data, private business numbers, or secrets in them.
 

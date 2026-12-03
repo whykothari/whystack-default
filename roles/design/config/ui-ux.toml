@@ -1,1 +1,4 @@
-# The UI-UX designer. Keys here override design.toml. It sets none yet.
+# The UI-UX designer. Keys here override design.toml.
+
+# The skills of this mode, by name in skills-registry/. whystack copies them into the role plugin.
+skills = ["ui-ux"]

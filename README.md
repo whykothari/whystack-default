@@ -7,23 +7,23 @@ The default stack of [whystack](https://github.com/whykothari/whystack): skills,
 | You want to | Do this |
 | --- | --- |
 | Use the skills in any agent | `npx skills add whykothari/whystack-default` |
-| Install one role as a Claude plugin | `/plugin marketplace add whykothari/whystack-default`, then `/plugin install marketing@whystack` |
-| Install one role as a Codex plugin | `codex plugin marketplace add whykothari/whystack-default`, then `codex plugin add marketing@whystack` and `codex plugin add whystack@whystack` |
 | Use it with whystack | Pick "whystack-default" in whystack onboarding. It clones this repo into `~/.whystack/stack`. |
 
-The marketplace is named `whystack`, so a plugin id is `<plugin>@whystack`.
+Roles install only from a local whystack, because whystack copies the skills of each role into its plugin.
 
 ## Layout
 
 | Path | What it holds |
 | --- | --- |
-| `roles/<role>/` | `skills/`, `config/<name>.toml` for the role and each sub-role, `plugin.json`, and `mcp.json` |
+| `roles/<role>/` | `config/<name>.toml` for the role and each sub-role, and `plugin.json`. whystack copies the listed skills into `skills/`, which git ignores. |
+| `skills-registry/` | Every role and core skill, one folder each |
+| `mcp-registry/` | Each MCP server that is not in a tool, one `<name>.json` each |
 | `tools/<tool>/` | `skills/`, `plugin.json`, and `mcp.json` for one outside program or service |
 | `agents/` | `AGENTS.md` for every agent, `stack.toml`, the Claude files, and the output styles |
 | `mods/` | Claude Code mods |
 | `.claude-plugin/marketplace.json` | The Claude marketplace: roles, tools, and mods |
 | `.agents/plugins/marketplace.json` | The Codex marketplace: roles and tools |
-| `skills.sh.json` | Tells `npx skills` where the roles and tools are |
+| `skills.sh.json` | Tells `npx skills` where the skills are: `skills-registry/` and `tools/` |
 
 ## What is in the stack
 
@@ -77,12 +77,13 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 
 | Task | Do this |
 | --- | --- |
-| Add a skill | Put the folder in `roles/<role>/skills/`, or in `tools/<tool>/skills/` when it is about one outside program. Run `whystack check`. |
-| Add a sub-role | In whystack-ui, open the role and make a profile. Or add its skill, invoke-only, and `config/<name>.toml`. Add a row to the team table of the role skill. |
+| Add a skill | Put the folder in `skills-registry/`, and add its name to `skills` in the config of each mode that uses it, or in `roles/core/config/core.toml` for every mode. Put it in `tools/<tool>/skills/` instead when it is about one outside program. Run `whystack check`, then `whystack refresh`. |
+| Change a skill | Edit it in `skills-registry/`. Run `whystack refresh`, or use Refresh on the role in whystack-ui. Claude uses the change at the next chat, and Codex when you pick the mode again. |
+| Add a sub-role | In whystack-ui, open the role and make a profile. Or add its skill, invoke-only, to `skills-registry/`, and add `config/<name>.toml` with `skills = ["<name>"]`. Add a row to the team table of the role skill. |
 | Add a task | Add `<task>.md` to the sub-role folder, and list it in the Task section of the sub-role. |
 | Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing`, and add it to both marketplaces. |
 | Add a tool | Copy the shape of `tools/pen-design`. Add it to both marketplaces, and to `inherit` in the config of each role that uses it. Then run `whystack deps`. |
-| Add an MCP server | Add it to the `mcp.json` of the tool, the role, or `roles/core` when every role uses it. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
+| Add an MCP server | Add it to the `mcp.json` of the tool. For a server with no tool, add `mcp-registry/<name>.json`, and add its name to `mcp` in the config of each mode that uses it, or in `roles/core/config/core.toml` for every mode. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
 | Change a harness setting | Edit `agents/stack.toml`. Run `whystack link`. |
 | Let agents reach a domain | In the project, run `whystack allow <domain>`. It goes into `.whystack/config.toml`. |
 
