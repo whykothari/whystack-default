@@ -9,13 +9,13 @@ The default stack of [whystack](https://github.com/whykothari/whystack): skills,
 | Use the skills in any agent | `npx skills add whykothari/whystack-default` |
 | Use it with whystack | Pick "whystack-default" in whystack onboarding. It clones this repo into `~/.whystack/stack`. |
 
-Roles install only from a local whystack, because whystack copies the skills of each role into its plugin.
+whystack copies the skills of each role into its plugin, and git keeps the copies. After an edit to a skill, run `whystack refresh` and commit the copies too.
 
 ## Layout
 
 | Path | What it holds |
 | --- | --- |
-| `roles/<role>/` | `config/<name>.toml` for the role and each sub-role, and `plugin.json`. whystack copies the listed skills into `skills/`, which git ignores. |
+| `roles/<role>/` | `config/<name>.toml` for the role and each sub-role, and `plugin.json`. whystack copies the listed skills into `skills/`, and git keeps them. |
 | `skills-registry/` | Every role and core skill, one folder each |
 | `mcp-registry/` | Each MCP server that is not in a tool, one `<name>.json` each |
 | `tools/<tool>/` | `skills/`, `plugin.json`, and `mcp.json` for one outside program or service |
