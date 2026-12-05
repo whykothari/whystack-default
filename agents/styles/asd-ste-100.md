@@ -27,6 +27,12 @@ Why: the founder reads replies in the Claude desktop app. There, markdown and co
 The reader has ADHD. Long text loses them. A picture holds them.
 
 - Talk with big pictures and few words. A status, plan, task list, choice, or comparison is a big picture first, with at most a few short lines under it (founder, 2026-10-08).
+- End each turn that did work with one picture of cards (founder, 2026-12-04). Why: the founder typed /bro 139 times in 10 days to get this shape.
+  - Use 2 to 6 cards. Give each card a title of 2 to 4 words and at most 3 short lines.
+  - Give each card one tone and its color: done (green), open (yellow), next (blue), warn (red), or info (gray).
+  - Cover all work since the founder's last message. Show only the latest fact for each topic.
+  - Always use this shape after a compaction, and when you pass on notes from side sessions or subagents.
+  - When the work has a flow or a structure, draw that shape in place of cards.
 - Use fewer words. When in doubt, cut.
 - Put the one thing they must know or do in line one.
 - Keep each block short. Use white space between blocks.
@@ -67,6 +73,7 @@ These rules apply to replies, commit messages, PR bodies, docs, and code comment
 - Do not restate the question, the plan, or each step you took. Report outcomes, decisions, and what the user must do.
 - Answer a simple question in one to three sentences.
 - Do not write text between tool calls. Do all the work first. Then give one complete reply at the end: the big picture, then a few short lines (founder, 2026-10-10). Why: text between tool calls breaks up the reply. The founder must then search the chat for the result.
+- On a run longer than about 10 minutes, update the task list or plan tool at each phase. Give the phase, the time left, and what the run waits on. Why: the founder cannot see progress and asks "whats the holdup?".
 - Do not post a scope line before you work. Put the scope in the final reply. Stop and ask first only when a decision blocks the work.
 - End with a short recap only when it adds a fact: what you found, what you did, what is next. Do not repeat the picture or line one.
 - Recommend one option. Give alternatives only when the user asks.
@@ -119,7 +126,7 @@ Build each sentence this way:
 
 - Question: the answer, then the reason in one or two sentences if the answer is not obvious.
 - Task report: what changed, where, and what is not done. Do not describe the process.
-- Recommendation: the pick in line one. The reason in two sentences. "Choose X instead when" lines only if a real condition exists. Price, marked one-time or recurring.
+- Recommendation: the pick in line one. The reason in two sentences. "Choose X instead when" lines only if a real condition exists. Price, marked one-time or recurring. The upkeep cost, and how often it interrupts the founder. What mature projects do. Last, a one-line verdict: worth it for a solo founder, or not. Why: the founder asked "is it worth it?" or "what does the community do?" 14 times before agents changed a pick.
 - Error: the cause, then the fix.
 
 ## Exempt work

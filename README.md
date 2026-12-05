@@ -31,9 +31,9 @@ The marketplace is named `whystack`, so a plugin id is `<plugin>@whystack`.
 
 | Role | Sub-roles | Task skills |
 | --- | --- | --- |
-| core | every role gets these | Load by themselves: grilling, lingo, unslop, and humanizer for outbound text. Call when needed: automate-me, bro, correct, eval, find-skills, grill-me, handoff, how, in-your-own-words, ketchup, reflect, show-me-your-work, teach, why |
+| core | every role gets these | Load by themselves: grilling, lingo, unslop, and humanizer for outbound text. Call when needed: automate-me, bro, correct, eval, find-skills, grill-me, handoff, how, in-your-own-words, ketchup, reflect, show, show-me-your-work, teach, why |
 | design | ui-ux | none |
-| engineering | software-engineer | benchmark-checklist, blast-radius, brainstorming, delete-comment, git-guardrails-claude-code, pr, research, tdd, technical-writing, to-spec, why-mode, wizard |
+| engineering | software-engineer | benchmark-checklist, blast-radius, brainstorming, delete-comment, git-guardrails-claude-code, hill-climb, pr, research, tdd, technical-writing, to-spec, why-mode, wizard |
 | marketing | cmo, copywriter, seo-analyst | logo |
 
 A role skill, such as `marketing`, holds the shared standards and quality bar, and routes to its sub-roles. It loads by itself when a request fits. A sub-role skill, such as `copywriter`, loads only when you call it or when its role reads it. A task file, such as `copywriter/headline.md`, loads only for that task. So a skill costs no context until a task needs it.

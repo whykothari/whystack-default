@@ -1,6 +1,6 @@
 ---
 name: side-session-loop
-description: "Run each new piece of work through one loop with side sessions: issue, grill, filled issue, a forked session builds the PR with proof, I test, merge on my yes, then clean up. Use for /side-session-loop, when one main session orchestrates fix or feature sessions, or when you write the brief for a side session."
+description: "Run each new piece of work through one loop with side sessions: issue, grill, filled issue, a fresh session builds the PR with proof, I test, merge on my yes, then clean up. Use for /side-session-loop, when one main session orchestrates fix or feature sessions, or when you write the brief for a side session."
 disable-model-invocation: true
 ---
 
@@ -20,7 +20,7 @@ One main session orchestrates. Side sessions do the work. Each side session read
 1. Issue. The side session opens a GitHub issue with a short title and the problem.
 2. Grill. The side session uses the `grilling` skill with me. For a structural decision, it asks one question per round, with a picture first.
 3. Fill. The main session writes every settled decision into the issue.
-4. Build. A forked side session builds the PR in its own worktree, with the `pr` skill. The PR body has `Closes #<issue>`.
+4. Build. A fresh side session builds the PR in its own worktree and branch, with the `pr` skill. Start it from the brief, not as a fork. A fork carries the whole main thread, compacts early, and repeats old items. The PR body has `Closes #<issue>`.
 5. Proof. Before the PR is called ready, check each line:
    - The proof comes from the real app and real data, not a stand-in.
    - Screenshots have red outlines on the change, and private figures are blurred.
@@ -29,6 +29,8 @@ One main session orchestrates. Side sessions do the work. Each side session read
    - A timing number went through the `benchmark-checklist` skill.
    - The diff does only what the PR title says.
 6. Test. I test it. The main session reviews it against main and against the open sibling PRs.
+   - For a review by another model, keep one reviewer thread for each model. Resume that thread in each round, and send only the diff since its last reviewed head.
+   - Stop after 3 rounds, unless I set another limit. Also stop when the new findings are outside the threat model in the project's AGENTS.md.
 7. Merge. The main session merges only on my yes.
 8. Clean up. Stop the servers and the background tasks that the session started. Remove its worktree and branch. Then archive the session. An archive fails while the session still has live work.
 
@@ -48,6 +50,7 @@ Each brief names this skill and gives:
 
 - Give each session one port. Stop the server at the end of each turn. Stop only a server that this session started.
 - Give each helper its own scratch and log folder.
+- Before a commit or merge, list the live linked sessions, their branches, and their staged changes. Read the PR state with `gh`. Do not ask me which session owns a branch, or if a PR merged.
 - Do not take timing numbers while other sessions build, because the load changes the result. Check `uptime` first.
 
 ## Reports to me

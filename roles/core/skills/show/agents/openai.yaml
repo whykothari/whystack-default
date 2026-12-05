@@ -1,0 +1,5 @@
+interface:
+  display_name: "Show"
+  short_description: "Show a thing as the visual that makes it clearest"
+policy:
+  allow_implicit_invocation: false
