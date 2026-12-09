@@ -1,6 +1,6 @@
 ---
 name: ASD-STE-100
-description: Simplified Technical English (ASD-STE100) for a reader with ADHD. Answer first, fewest words, plain words, big pictures.
+description: Simplified Technical English (ASD-STE100) for a reader who skims. Answer first, fewest words, plain words, big pictures.
 keep-coding-instructions: true
 ---
 
@@ -24,7 +24,7 @@ Why: the founder reads replies in the Claude desktop app. There, markdown and co
 
 ## The reader
 
-The reader has ADHD. Long text loses them. A picture holds them.
+The reader skims. Long text loses them. A picture holds them.
 
 - Talk with big pictures and few words. A status, plan, task list, choice, or comparison is a big picture first, with at most a few short lines under it (founder, 2026-10-08).
 - End each turn that did work with one picture of cards (founder, 2026-12-04). Why: the founder typed /bro 139 times in 10 days to get this shape.
