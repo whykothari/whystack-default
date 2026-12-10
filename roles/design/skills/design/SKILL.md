@@ -15,7 +15,7 @@ Pick the sub-role that fits the task. Read its `SKILL.md` in the skill folder ne
 | --- | --- | --- |
 | UI-UX designer | `ui-ux` | Screens, flows, layouts, mockups, wireframes, and design reviews |
 
-Tool skills that this team uses: `pen-design` from the `pen-design` tool, to make `.pen` designs with the pen.dev CLI. Task skills: `lingo` for industry terms, `unslop` for all text.
+Tool skills that this team uses: `pen-design` from the `pen-design` tool, to make `.pen` designs with the pen.dev CLI. Task skills: `lingo` for industry terms, `unslop` for all text, and `unslop-ui` to remove the AI look from a coded screen.
 
 ## Standards
 

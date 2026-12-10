@@ -16,6 +16,10 @@ Load the `design` skill first, if it is not loaded yet.
 4. **Iterate.** When I ask for a change, start from the last `.pen` file with `--in`.
 5. **Check.** Check the quality bar in `design`.
 
+## Coded screens
+
+When the screen is code, such as HTML, React, or Tailwind, or when I ask you to unslop or polish a screen, read `../unslop-ui/SKILL.md` and follow it in place of the steps above.
+
 ## Stop and ask
 
 Ask before you log in to pen.dev, create an account, or install the CLI.

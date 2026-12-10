@@ -32,7 +32,7 @@ The marketplace is named `whystack`, so a plugin id is `<plugin>@whystack`.
 | Role | Sub-roles | Task skills |
 | --- | --- | --- |
 | core | every role gets these | Load by themselves: grilling, lingo, unslop, and humanizer for outbound text. Call when needed: automate-me, bro, correct, eval, find-skills, grill-me, handoff, how, in-your-own-words, ketchup, reflect, show, show-me-your-work, teach, why |
-| design | ui-ux | none |
+| design | ui-ux | unslop-ui |
 | engineering | software-engineer | benchmark-checklist, blast-radius, brainstorming, delete-comment, git-guardrails-claude-code, hill-climb, pr, research, tdd, technical-writing, to-spec, why-mode, wizard |
 | marketing | cmo, copywriter, seo-analyst | logo |
 
