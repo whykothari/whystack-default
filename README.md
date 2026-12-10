@@ -83,8 +83,8 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 | Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing`, and add it to both marketplaces. |
 | Add a tool | Copy the shape of `tools/pen-design`. Add it to both marketplaces, and to `inherit` in the config of each role that uses it. Then run `whystack deps`. |
 | Add an MCP server | Add it to the `mcp.json` of the tool, the role, or `roles/core` when every role uses it. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
-| Change a harness setting | Edit `agents/stack.toml`. Run `whystack link`. |
-| Let agents reach a domain | In the project, run `whystack allow <domain>`. It goes into `.whystack/config.toml`. |
+| Change a harness setting | Set it in the agent. `whystack link` copies only the skills that are off, the plugins, and the hooks of `agents/stack.toml`. |
+| Let agents reach a domain | Allow it in the sandbox settings of the agent. |
 
 ## Licence
 

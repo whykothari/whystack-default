@@ -73,7 +73,6 @@ command = "bash ~/.claude/statusline.sh"
 soft_deny = [
   "$defaults",
   "Bash(whystack mode *)",
-  "Bash(whystack allow *)",
   "Bash(whystack link*)",
   "Bash(whystack undo*)",
   "Bash(whystack deps*)",
