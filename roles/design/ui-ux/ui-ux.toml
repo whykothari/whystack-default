@@ -1,0 +1,9 @@
+# The UI-UX designer, a sub-role of design. A plugin of its own, with whole lists: it inherits nothing from design.
+# Sync with role on its page copies changes from the role that you pick.
+
+# The plugins that this mode turns on: tools, and other roles or sub-roles.
+# whystack writes them as the dependencies of this mode in .claude-plugin/marketplace.json.
+inherit = ["pen-design", "blender", "canva", "excalidraw", "figma", "gmail", "google-calendar", "google-docs", "google-drive", "google-slides", "granola", "higgsfield", "lucid", "sketchup", "slack", "tldraw"]
+
+# The skills of this mode, by name in skills-registry/. whystack copies them into the plugin of this mode.
+skills = ["design", "ui-ux"]

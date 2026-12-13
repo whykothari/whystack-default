@@ -8,13 +8,13 @@
   "plugins": [
     {
       "name": "whystack",
-      "source": "./roles/core",
+      "source": "./roles/core/core",
       "description": "Shared skills for every whystack role: research, grilling, writing, and evals.",
       "strict": false
     },
     {
       "name": "design",
-      "source": "./roles/design",
+      "source": "./roles/design/design",
       "description": "The design role: router and UI-UX designer, with shared standards and a quality bar.",
       "strict": false,
       "dependencies": [
@@ -37,8 +37,32 @@
       ]
     },
     {
+      "name": "ui-ux",
+      "source": "./roles/design/ui-ux",
+      "description": "The UI-UX designer, a sub-role of design.",
+      "strict": false,
+      "dependencies": [
+        "pen-design",
+        "blender",
+        "canva",
+        "excalidraw",
+        "figma",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "lucid",
+        "sketchup",
+        "slack",
+        "tldraw"
+      ]
+    },
+    {
       "name": "engineering",
-      "source": "./roles/engineering",
+      "source": "./roles/engineering/engineering",
       "description": "The engineering role: router, software engineer, and blast-radius, with shared standards and a quality bar.",
       "strict": false,
       "dependencies": [
@@ -61,9 +85,99 @@
       ]
     },
     {
+      "name": "software-engineer",
+      "source": "./roles/engineering/software-engineer",
+      "description": "The software engineer, a sub-role of engineering.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "context7",
+        "excalidraw",
+        "figma",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "granola",
+        "infisical-docs",
+        "lucid",
+        "openai-docs",
+        "shopify",
+        "slack",
+        "tldraw"
+      ]
+    },
+    {
       "name": "marketing",
-      "source": "./roles/marketing",
+      "source": "./roles/marketing/marketing",
       "description": "The marketing role: router, CMO, copywriter, and SEO/AEO/GEO analyst, with shared standards and a quality bar.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "cmo",
+      "source": "./roles/marketing/cmo",
+      "description": "The CMO, a sub-role of marketing.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "copywriter",
+      "source": "./roles/marketing/copywriter",
+      "description": "The copywriter, a sub-role of marketing.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "seo-analyst",
+      "source": "./roles/marketing/seo-analyst",
+      "description": "The SEO, AEO, and GEO analyst, a sub-role of marketing.",
       "strict": false,
       "dependencies": [
         "apify",

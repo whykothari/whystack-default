@@ -1,0 +1,8 @@
+# The engineering role. Each sub-role is a folder next to this one: a plugin of its own, with whole lists. It inherits nothing from this file.
+
+# The plugins that this mode turns on with the role: tools, and other roles or sub-roles.
+# whystack writes them as the dependencies of this mode in .claude-plugin/marketplace.json.
+inherit = ["apify", "context7", "excalidraw", "figma", "gmail", "google-calendar", "google-docs", "google-drive", "google-sheets", "granola", "infisical-docs", "lucid", "openai-docs", "shopify", "slack", "tldraw"]
+
+# The skills of this mode, by name in skills-registry/. whystack copies them into the plugin of this mode.
+skills = ["benchmark-checklist", "blast-radius", "brainstorming", "delete-comment", "engineering", "git-guardrails-claude-code", "pr", "research", "side-session-loop", "tdd", "technical-writing", "to-spec", "why-mode", "wizard", "software-engineer"]

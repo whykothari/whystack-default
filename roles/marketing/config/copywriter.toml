@@ -1,4 +1,0 @@
-# The copywriter. Keys here override marketing.toml.
-
-# The skills of this mode, by name in skills-registry/. whystack copies them into the role plugin.
-skills = ["copywriter"]

@@ -9,20 +9,20 @@ The default stack of [whystack](https://github.com/whykothari/whystack): skills,
 | Use the skills in any agent | `npx skills add whykothari/whystack-default` |
 | Use it with whystack | Pick "whystack-default" in whystack onboarding. It clones this repo into `~/.whystack/stack`. |
 
-whystack copies the skills of each role into its plugin, and git keeps the copies. After an edit to a skill, run `whystack refresh` and commit the copies too.
+whystack copies the skills of each mode into its plugin, and git keeps the copies. After an edit to a skill, run `whystack refresh` and commit the copies too.
 
 ## Layout
 
 | Path | What it holds |
 | --- | --- |
-| `roles/<role>/` | `config/<name>.toml` for the role and each sub-role, and `plugin.json`. whystack copies the listed skills into `skills/`, and git keeps them. |
+| `roles/<role>/<mode>/` | One folder for the role and one for each sub-role. Each holds `<mode>.toml` and `plugin.json`, and is a plugin of its own. whystack copies the listed skills into `skills/`, and git keeps them. |
 | `skills-registry/` | Every role and core skill, one folder each |
 | `mcp-registry/` | Each MCP server that is not in a tool, one `<name>.json` each |
 | `tools/<tool>/` | `skills/`, `plugin.json`, and `mcp.json` for one outside program or service |
 | `agents/` | `AGENTS.md` for every agent, `stack.toml`, the Claude files, and the output styles |
 | `mods/` | Claude Code mods |
-| `.claude-plugin/marketplace.json` | The Claude marketplace: roles, tools, and mods |
-| `.agents/plugins/marketplace.json` | The Codex marketplace: roles and tools |
+| `.claude-plugin/marketplace.json` | The Claude marketplace: modes, tools, and mods |
+| `.agents/plugins/marketplace.json` | The Codex marketplace: modes and tools |
 | `skills.sh.json` | Tells `npx skills` where the skills are: `skills-registry/` and `tools/` |
 
 ## What is in the stack
@@ -67,7 +67,7 @@ A role skill, such as `marketing`, holds the shared standards and quality bar, a
 | slack | none, MCP server `slack` | design, engineering, marketing |
 | tldraw | none, MCP server `tldraw` | design, engineering |
 
-A tool holds the skills and MCP servers for one outside program or service. Each tool is its own plugin. A role lists its tools in `inherit = [...]` in `config/<role>.toml`. A sub-role can add more, also other roles or sub-roles, and the lists add up. `whystack deps` writes them as the `dependencies` of the role in `.claude-plugin/marketplace.json`, and `whystack check` fails when the two differ.
+A tool holds the skills and MCP servers for one outside program or service. Each tool is its own plugin. A mode lists its tools in `inherit = [...]` in its `<mode>.toml`. The list can also name other roles or sub-roles. A sub-role holds its whole list, and Sync with role in whystack-ui copies changes from the role. `whystack deps` writes each list as the `dependencies` of the mode in `.claude-plugin/marketplace.json`, and `whystack check` fails when the two differ.
 
 ## Use a role
 
@@ -77,13 +77,13 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 
 | Task | Do this |
 | --- | --- |
-| Add a skill | Put the folder in `skills-registry/`, and add its name to `skills` in the config of each mode that uses it, or in `roles/core/config/core.toml` for every mode. Put it in `tools/<tool>/skills/` instead when it is about one outside program. Run `whystack check`, then `whystack refresh`. |
+| Add a skill | Put the folder in `skills-registry/`, and add its name to `skills` in the config of each mode that uses it, or in `roles/core/core/core.toml` for every mode. Put it in `tools/<tool>/skills/` instead when it is about one outside program. Run `whystack check`, then `whystack refresh`. |
 | Change a skill | Edit it in `skills-registry/`. Run `whystack refresh`, or use Refresh on the role in whystack-ui. Claude uses the change at the next chat, and Codex when you pick the mode again. |
-| Add a sub-role | In whystack-ui, open the role and make a profile. Or add its skill, invoke-only, to `skills-registry/`, and add `config/<name>.toml` with `skills = ["<name>"]`. Add a row to the team table of the role skill. |
+| Add a sub-role | In whystack-ui, open the role and use New sub-role. Or add its skill, invoke-only, to `skills-registry/`, copy the role folder to `roles/<role>/<name>/`, rename the TOML file to `<name>.toml`, add `"<name>"` to its `skills`, set the name in `plugin.json`, and add it to both marketplaces. Add a row to the team table of the role skill. |
 | Add a task | Add `<task>.md` to the sub-role folder, and list it in the Task section of the sub-role. |
-| Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing`, and add it to both marketplaces. |
-| Add a tool | Copy the shape of `tools/pen-design`. Add it to both marketplaces, and to `inherit` in the config of each role that uses it. Then run `whystack deps`. |
-| Add an MCP server | Add it to the `mcp.json` of the tool. For a server with no tool, add `mcp-registry/<name>.json`, and add its name to `mcp` in the config of each mode that uses it, or in `roles/core/config/core.toml` for every mode. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
+| Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing/marketing`, and add each mode to both marketplaces. |
+| Add a tool | Copy the shape of `tools/pen-design`. Add it to both marketplaces, and to `inherit` in the config of each mode that uses it. Then run `whystack deps`. |
+| Add an MCP server | Add it to the `mcp.json` of the tool. For a server with no tool, add `mcp-registry/<name>.json`, and add its name to `mcp` in the config of each mode that uses it, or in `roles/core/core/core.toml` for every mode. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
 | Change a harness setting | Edit `agents/stack.toml`. Run `whystack link`. |
 | Let agents reach a domain | In the project, run `whystack allow <domain>`. It goes into `.whystack/config.toml`. |
 
