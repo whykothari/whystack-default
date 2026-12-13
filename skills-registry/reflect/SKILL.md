@@ -19,7 +19,7 @@ Read only this session's transcript and the transcripts of the side sessions tha
 - Claude Code: `~/.claude/projects/<project-folder>/<session-id>.jsonl`. The project folder is the work folder path with each `/` and `.` changed to `-`. Subagent transcripts are in `<session-id>/subagents/`.
 - Codex: `~/.codex/sessions/<year>/<month>/<day>/*.jsonl`.
 
-List the newest files with `ls -t <folder>/*.jsonl | head -5`. Take the file whose first user message matches this session's first prompt. A side session in a worktree has its own project folder, such as `<project-folder>--claude-worktrees-<name>`. Find its file by its session ID across all folders in `~/.claude/projects`. Large transcripts: write a digest of each one (user text, assistant text, tool calls, errors), and drop digests that overlap. If none matches, write a short digest of the session and pass that instead.
+List the newest files with `ls -t <folder>/*.jsonl | head -5`. Take the file whose first user message matches this session's first prompt. A side session in a worktree has its own project folder, such as `<project-folder>--claude-worktrees-<name>`. Find its file by its session ID across all folders in `~/.claude/projects`. Large transcripts: write a digest of each one (user text, assistant text, tool calls, errors). A forked session repeats the messages of its parent. Before you count events, remove the repeats by message ID (`uuid` in Claude Code), and keep the first session for each event. If none matches, write a short digest of the session and pass that instead.
 
 ## 2. Start three reviewers at the same time
 

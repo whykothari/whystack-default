@@ -13,12 +13,17 @@ Question me until we both understand the plan the same way. The plan can be code
 
 Each decision leads to the decisions that depend on it. The open set is every decision whose earlier decisions are already settled. These are the questions you can ask now without a guess about answers you do not have yet.
 
+For a feature, the root question is: who uses it, and what breaks without it? Settle it before any question about how the feature works. Why: some features were built first and asked about later, then removed.
+
 ## Rounds
 
 Ask the whole open set in one round. Then wait for my answers.
 
 - In Claude Code, use the AskUserQuestion tool. It takes up to 4 questions per call. Put your recommended answer first, with "(Recommended)" after its label. If the open set has more than 4 questions, ask the most important 4 first. Collect answers only with this tool, never through a widget, because widget clicks do not reach you. Each question takes up to 4 options. Use multiSelect only when several answers can apply, and split a long pick list into grouped questions.
+- If one answer from this tool does not reach you, do not ask me to send it again. Ask the rest of the questions in this session as numbered plain text.
 - In Codex or without that tool, write each question in plain text, numbered, with your recommended answer on the next line.
+
+When most questions in the open set have a clear recommended answer, do not ask them one by one. Show all of them with your picks in one list. Then ask one question: accept all picks, or name the exceptions. Ask separate questions only about the items with no clear pick. Why: 48 settings once became 56 separate questions.
 
 For a structural decision, such as architecture or a domain model, ask one question per round. Before the question, show a picture of the options: a drawn mockup with labelled IDs, or a real screenshot with markers. Say how mature open-source projects solve it, and the impact of each option.
 

@@ -69,9 +69,14 @@ type = "command"
 command = "bash ~/.claude/statusline.sh"
 
 [claude.autoMode]
-# Agents never edit shell config files on their own. The device keeps its other rules.
+# Agents never edit shell config files on their own, and never change whystack outside its MCP tools. The device keeps its other rules.
 soft_deny = [
   "$defaults",
+  "Bash(whystack mode *)",
+  "Bash(whystack allow *)",
+  "Bash(whystack link*)",
+  "Bash(whystack undo*)",
+  "Bash(whystack deps*)",
   "Edit(~/.zshrc)",
   "Edit(~/.zprofile)",
   "Edit(~/.zshenv)",

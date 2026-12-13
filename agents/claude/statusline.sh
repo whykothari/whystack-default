@@ -40,27 +40,27 @@ if git -C "$cwd" rev-parse --git-dir > /dev/null 2>&1; then
     || git -C "$cwd" rev-parse --short HEAD 2>/dev/null)
 fi
 
-# The whystack mode of this project: the mode that whystack applied, from the whystack home.
+# The whystack mode of this project: the mode that whystack applied, as whystack mode --applied prints it.
 # When the top-level mode key of .whystack/config.toml picks another mode, the status line shows that pick after an arrow.
 # A project can have no git, so the walk goes up from the folder where the session started to the project top.
 # whystack applies a mode only at a project top, so the nearest folder with an applied mode or a .whystack/config.toml is the top.
 # A folder with .git is a project of its own, so the walk stops there. It also stops below the home folder, which gets no mode.
 # Claude Code reads .claude/ at the top of a git repo, but with no git only in the folder where the session started.
 # So a session that started below the top of a project with no git has no mode, and the status line says so.
-mode="" mode_pick="" mode_off=""
-whystack_home="${WHYSTACK_HOME:-$HOME/.whystack}"
+mode="" mode_pick="" mode_off="" applied_mode="" applied_top=""
+tab=$(printf '\t')
 user_home=$(cd "$HOME" 2>/dev/null && pwd -P)
 start=$(cd "${project_dir:-$cwd}" 2>/dev/null && pwd -P)
+if [ -n "$start" ] && command -v whystack >/dev/null 2>&1; then
+  applied=$(whystack mode --applied "$start" 2>/dev/null | head -n 1)
+  case "$applied" in
+    *"$tab"*) applied_mode="${applied%%"$tab"*}" applied_top="${applied#*"$tab"}" ;;
+  esac
+fi
 d="$start"
 while [ -n "$d" ] && [ "$d" != / ] && [ "$d" != "$user_home" ]; do
-  # With a home, whystack keeps the state in its projects/ folder. Without one, in the older use/ folder.
-  if [ -d "$whystack_home/stack/roles" ]; then
-    applied="$whystack_home/projects/$(printf '%s' "$d" | tr '/' '-')-$(printf '%s' "$d" | cksum | cut -d ' ' -f 1)/name"
-  else
-    applied="${XDG_STATE_HOME:-$HOME/.local/state}/whystack/use/$(printf '%s' "$d" | tr '/' '_')/name"
-  fi
-  if [ -f "$applied" ] || [ -f "$d/.whystack/config.toml" ] || [ -e "$d/.git" ]; then
-    [ -f "$applied" ] && mode=$(cat "$applied")
+  if [ "$d" = "$applied_top" ] || [ -f "$d/.whystack/config.toml" ] || [ -e "$d/.git" ]; then
+    [ "$d" = "$applied_top" ] && mode="$applied_mode"
     [ -f "$d/.whystack/config.toml" ] &&
       mode_pick=$(sed -n -e '/^[[:space:]]*\[/q' -e 's/^[[:space:]]*["'\'']\{0,1\}mode["'\'']\{0,1\}[[:space:]]*=[[:space:]]*["'\'']\([^"'\'']*\)["'\''].*/\1/p' "$d/.whystack/config.toml" | head -n 1)
     [ "$d" = "$start" ] || [ -e "$d/.git" ] || mode_off=1
