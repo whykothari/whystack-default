@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/ketchup"
+commit = "bc1443790cc980d0ea857663260a831299884508"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"

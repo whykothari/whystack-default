@@ -1,0 +1,5 @@
+source = "blader/humanizer"
+commit = "3e5f816b5609c4002aebb69f12c6476fe3347d0a"
+pinned = 2026-12-01
+license = "MIT"
+author = "Siqi Chen"

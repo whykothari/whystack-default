@@ -32,7 +32,7 @@ The marketplace is named `whystack`, so a plugin id is `<plugin>@whystack`.
 | Role | Sub-roles | Task skills |
 | --- | --- | --- |
 | core | every role gets these | Load by themselves: grilling, lingo, unslop, and humanizer for outbound text. Call when needed: automate-me, bro, correct, eval, find-skills, grill-me, handoff, how, in-your-own-words, ketchup, reflect, show, show-me-your-work, teach, why |
-| design | ui-ux | unslop-ui |
+| design | ui-ux | extract-style, unslop-ui |
 | engineering | software-engineer | benchmark-checklist, blast-radius, brainstorming, delete-comment, git-guardrails-claude-code, hill-climb, pr, research, tdd, technical-writing, to-spec, why-mode, wizard |
 | marketing | cmo, copywriter, seo-analyst | logo |
 
@@ -77,7 +77,7 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 
 | Task | Do this |
 | --- | --- |
-| Add a skill | Put the folder in `roles/<role>/skills/`, or in `tools/<tool>/skills/` when it is about one outside program. Run `whystack check`. |
+| Add a skill | Put the folder in `roles/<role>/skills/`, or in `tools/<tool>/skills/` when it is about one outside program. Add its `SOURCE.toml`. Run `whystack check`. |
 | Add a sub-role | In whystack-ui, open the role and make a profile. Or add its skill, invoke-only, and `config/<name>.toml`. Add a row to the team table of the role skill. |
 | Add a task | Add `<task>.md` to the sub-role folder, and list it in the Task section of the sub-role. |
 | Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing`, and add it to both marketplaces. |

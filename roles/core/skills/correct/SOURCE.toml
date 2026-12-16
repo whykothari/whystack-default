@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/correct"
+commit = "e5136d82418d2db3165ea1050d17577cd618cc05"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"

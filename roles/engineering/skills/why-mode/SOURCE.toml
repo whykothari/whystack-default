@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/poteto-mode"
+commit = "dd24b6707267cd89c6621c4efc6fa91a1d0666ec"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"

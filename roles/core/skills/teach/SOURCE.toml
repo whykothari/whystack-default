@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/teach"
+commit = "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"
