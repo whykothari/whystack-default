@@ -18,7 +18,6 @@ whystack copies the skills of each mode into its plugin, and git keeps the copie
 | --- | --- |
 | `roles/<role>/<mode>/` | One folder for the role and one for each sub-role. Each holds `<mode>.toml` and `plugin.json`, and is a plugin of its own. whystack copies the listed skills into `skills/`, and git keeps them. |
 | `skill-registry/` | Every role and core skill, one folder each |
-| `mcp-registry/` | Each MCP server that is not in a tool, one `<name>.json` each |
 | `plugin-registry/<tool>/` | `skills/`, `plugin.json`, and `mcp.json` for one outside program or service |
 | `agents/` | `AGENTS.md` for every agent, `stack.toml`, the Claude files, and the output styles |
 | `mods/` | Claude Code mods |
@@ -84,7 +83,7 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 | Add a task | Add `<task>.md` to the sub-role folder, and list it in the Task section of the sub-role. |
 | Add a role | In whystack-ui, use New role on the Roles page. Or copy the shape of `roles/marketing/marketing`, and add each mode to both marketplaces. |
 | Add a tool | Copy the shape of `plugin-registry/pen-design`. Add it to both marketplaces, and to `inherit` in the config of each mode that uses it. Then run `whystack deps`. |
-| Add an MCP server | Add it to the `mcp.json` of the tool. For a server with no tool, add `mcp-registry/<name>.json`, and add its name to `mcp` in the config of each mode that uses it, or in `roles/core/core/core.toml` for every mode. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
+| Add an MCP server | Add it to the `mcp.json` of a tool. For a new server, use Add a new MCP server on the MCPs tab of a role in whystack-ui: it makes a tool of its own. Or copy the shape of `plugin-registry/apify`, add it to both marketplaces, and to `inherit` of each mode that uses it, then run `whystack deps`. Use type `stdio` with a command from PATH, such as `npx`, or type `streamable-http`. Put no secrets in it. |
 | Change a harness setting | Edit `agents/stack.toml`. Run `whystack link`. |
 | Let agents reach a domain | In the project, run `whystack allow <domain>`. It goes into `.whystack/config.toml`. |
 
