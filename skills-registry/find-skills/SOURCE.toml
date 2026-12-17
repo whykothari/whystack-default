@@ -1,0 +1,5 @@
+source = "vercel-labs/skills/skills/find-skills"
+commit = "d6b37f62ae23c3825b0ed16c73e123eee0a41fdc"
+pinned = 2026-12-01
+license = "MIT"
+author = "Vercel"

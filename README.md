@@ -32,7 +32,7 @@ whystack copies the skills of each mode into its plugin, and git keeps the copie
 | Role | Sub-roles | Task skills |
 | --- | --- | --- |
 | core | every role gets these | Load by themselves: grilling, lingo, unslop, and humanizer for outbound text. Call when needed: automate-me, bro, correct, eval, find-skills, grill-me, handoff, how, in-your-own-words, ketchup, reflect, show, show-me-your-work, teach, why |
-| design | ui-ux | unslop-ui |
+| design | ui-ux | extract-style, unslop-ui |
 | engineering | software-engineer | benchmark-checklist, blast-radius, brainstorming, delete-comment, git-guardrails-claude-code, hill-climb, pr, research, tdd, technical-writing, to-spec, why-mode, wizard |
 | marketing | cmo, copywriter, seo-analyst | logo |
 
@@ -77,7 +77,7 @@ Pick a role per project with `whystack mode <role>`. See [Use a role](https://gi
 
 | Task | Do this |
 | --- | --- |
-| Add a skill | Put the folder in `skills-registry/`, and add its name to `skills` in the config of each mode that uses it, or in `roles/core/core/core.toml` for every mode. Put it in `tools/<tool>/skills/` instead when it is about one outside program. Run `whystack check`, then `whystack refresh`. |
+| Add a skill | Put the folder in `skills-registry/`, and add its name to `skills` in the config of each mode that uses it, or in `roles/core/core/core.toml` for every mode. Put it in `tools/<tool>/skills/` instead when it is about one outside program. Add its `SOURCE.toml`. Run `whystack check`, then `whystack refresh`. |
 | Change a skill | Edit it in `skills-registry/`. Run `whystack refresh`, or use Refresh on the role in whystack-ui. Claude uses the change at the next chat, and Codex when you pick the mode again. |
 | Add a sub-role | In whystack-ui, open the role and use New sub-role. Or add its skill, invoke-only, to `skills-registry/`, copy the role folder to `roles/<role>/<name>/`, rename the TOML file to `<name>.toml`, add `"<name>"` to its `skills`, set the name in `plugin.json`, and add it to both marketplaces. Add a row to the team table of the role skill. |
 | Add a task | Add `<task>.md` to the sub-role folder, and list it in the Task section of the sub-role. |

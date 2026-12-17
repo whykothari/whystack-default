@@ -115,7 +115,7 @@ onFailure = "block"
 "diagram-pane@whystack" = false
 "filetree@whystack" = false
 "helper-desk@whystack" = false
-"humanizer@humanizer" = true
+"humanizer@humanizer" = false
 "pstack@cursor-plugins" = true
 "replay-theater@whystack" = false
 

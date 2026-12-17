@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/in-your-own-words"
+commit = "dbf49813a39c1a5389c5e28cb8e4c1c2379e2454"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"

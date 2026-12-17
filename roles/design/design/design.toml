@@ -5,4 +5,4 @@
 inherit = ["pen-design", "blender", "canva", "excalidraw", "figma", "gmail", "google-calendar", "google-docs", "google-drive", "google-slides", "granola", "higgsfield", "lucid", "sketchup", "slack", "tldraw"]
 
 # The skills of this mode, by name in skills-registry/. whystack copies them into the plugin of this mode.
-skills = ["design", "unslop-ui", "ui-ux"]
+skills = ["design", "extract-style", "unslop-ui", "ui-ux"]
