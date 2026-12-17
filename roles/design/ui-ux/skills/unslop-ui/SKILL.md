@@ -11,7 +11,7 @@ metadata:
 
 # Unslop UI
 
-Adapted from heydamir/unslop at 8091f22 (CC BY 4.0, Damir Sokolovsky). See LICENSE. The only changes are the name and the load setting.
+Adapted from heydamir/unslop (CC BY 4.0, Damir Sokolovsky). See LICENSE. The only changes are the name and the load setting.
 
 unslop was created by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the Unslopping series on X. It is licensed under CC BY 4.0, so keep this credit in any copy or adaptation.
 

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Extract style"
+  short_description: "Turn a visual reference into a live canvas of its style"
+  default_prompt: "Use $extract-style to capture the style of this reference."
+policy:
+  allow_implicit_invocation: false
