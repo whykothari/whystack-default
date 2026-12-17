@@ -1,0 +1,5 @@
+source = "ibelick/skills/skills/extract-taste"
+commit = "9cbc21ecaadc099e4ba6478b051b615cbe9d066a"
+pinned = 2026-12-16
+license = "MIT"
+author = "Julien Thibeaut"

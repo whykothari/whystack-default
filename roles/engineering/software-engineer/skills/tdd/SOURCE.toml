@@ -1,0 +1,5 @@
+source = "cursor/plugins/pstack/skills/tdd"
+commit = "b0b9c7a0baf8b6aa1d00bf77d4101e577d4ba411"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"

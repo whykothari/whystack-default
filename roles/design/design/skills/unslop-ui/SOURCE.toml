@@ -1,0 +1,5 @@
+source = "heydamir/unslop/skills/unslop"
+commit = "8091f22aaf303843caf45528541f746b4767e3de"
+pinned = 2026-12-10
+license = "CC-BY-4.0"
+author = "Damir Sokolovsky"

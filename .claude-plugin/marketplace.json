@@ -8,17 +8,39 @@
   "plugins": [
     {
       "name": "whystack",
-      "source": "./roles/core",
+      "source": "./roles/core/core",
       "description": "Shared skills for every whystack role: research, grilling, writing, and evals.",
-      "strict": false,
-      "mcpServers": "./mcp.json"
+      "strict": false
     },
     {
       "name": "design",
-      "source": "./roles/design",
+      "source": "./roles/design/design",
       "description": "The design role: router and UI-UX designer, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
+      "dependencies": [
+        "pen-design",
+        "blender",
+        "canva",
+        "excalidraw",
+        "figma",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "lucid",
+        "sketchup",
+        "slack",
+        "tldraw"
+      ]
+    },
+    {
+      "name": "ui-ux",
+      "source": "./roles/design/ui-ux",
+      "description": "The UI-UX designer, a sub-role of design.",
+      "strict": false,
       "dependencies": [
         "pen-design",
         "blender",
@@ -40,10 +62,33 @@
     },
     {
       "name": "engineering",
-      "source": "./roles/engineering",
+      "source": "./roles/engineering/engineering",
       "description": "The engineering role: router, software engineer, and blast-radius, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
+      "dependencies": [
+        "apify",
+        "context7",
+        "excalidraw",
+        "figma",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "granola",
+        "infisical-docs",
+        "lucid",
+        "openai-docs",
+        "shopify",
+        "slack",
+        "tldraw"
+      ]
+    },
+    {
+      "name": "software-engineer",
+      "source": "./roles/engineering/software-engineer",
+      "description": "The software engineer, a sub-role of engineering.",
+      "strict": false,
       "dependencies": [
         "apify",
         "context7",
@@ -65,10 +110,75 @@
     },
     {
       "name": "marketing",
-      "source": "./roles/marketing",
+      "source": "./roles/marketing/marketing",
       "description": "The marketing role: router, CMO, copywriter, and SEO/AEO/GEO analyst, with shared standards and a quality bar.",
       "strict": false,
-      "mcpServers": "./mcp.json",
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "cmo",
+      "source": "./roles/marketing/cmo",
+      "description": "The CMO, a sub-role of marketing.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "copywriter",
+      "source": "./roles/marketing/copywriter",
+      "description": "The copywriter, a sub-role of marketing.",
+      "strict": false,
+      "dependencies": [
+        "apify",
+        "canva",
+        "dataforseo",
+        "gmail",
+        "google-calendar",
+        "google-docs",
+        "google-drive",
+        "google-sheets",
+        "google-slides",
+        "granola",
+        "higgsfield",
+        "moodys",
+        "shopify",
+        "slack"
+      ]
+    },
+    {
+      "name": "seo-analyst",
+      "source": "./roles/marketing/seo-analyst",
+      "description": "The SEO, AEO, and GEO analyst, a sub-role of marketing.",
+      "strict": false,
       "dependencies": [
         "apify",
         "canva",
@@ -88,168 +198,168 @@
     },
     {
       "name": "pen-design",
-      "source": "./tools/pen-design",
+      "source": "./plugin-registry/pen-design",
       "description": "The pen.dev tool: the pen-design skill to make .pen designs with the pen.dev CLI.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "apify",
-      "source": "./tools/apify",
+      "source": "./plugin-registry/apify",
       "description": "The Apify tool: web scraping and automation actors.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "blender",
-      "source": "./tools/blender",
+      "source": "./plugin-registry/blender",
       "description": "The Blender tool: the Blender Lab MCP server. It needs the MCP add-on in Blender.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "canva",
-      "source": "./tools/canva",
+      "source": "./plugin-registry/canva",
       "description": "The Canva tool: designs, brand kits, and exports.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "context7",
-      "source": "./tools/context7",
+      "source": "./plugin-registry/context7",
       "description": "The Context7 tool: current docs for code libraries.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "dataforseo",
-      "source": "./tools/dataforseo",
+      "source": "./plugin-registry/dataforseo",
       "description": "The DataForSEO tool: search, keyword, and backlink data.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "excalidraw",
-      "source": "./tools/excalidraw",
+      "source": "./plugin-registry/excalidraw",
       "description": "The Excalidraw tool: hand-drawn diagrams.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "figma",
-      "source": "./tools/figma",
+      "source": "./plugin-registry/figma",
       "description": "The Figma tool: design files, components, and code from designs.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "gmail",
-      "source": "./tools/gmail",
+      "source": "./plugin-registry/gmail",
       "description": "The Gmail tool: read, search, and draft email.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-calendar",
-      "source": "./tools/google-calendar",
+      "source": "./plugin-registry/google-calendar",
       "description": "The Google Calendar tool: events and free time.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-docs",
-      "source": "./tools/google-docs",
+      "source": "./plugin-registry/google-docs",
       "description": "The Google Docs tool: read and edit documents.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-drive",
-      "source": "./tools/google-drive",
+      "source": "./plugin-registry/google-drive",
       "description": "The Google Drive tool: find and read files.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-sheets",
-      "source": "./tools/google-sheets",
+      "source": "./plugin-registry/google-sheets",
       "description": "The Google Sheets tool: read and edit spreadsheets.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-slides",
-      "source": "./tools/google-slides",
+      "source": "./plugin-registry/google-slides",
       "description": "The Google Slides tool: read and edit decks.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "granola",
-      "source": "./tools/granola",
+      "source": "./plugin-registry/granola",
       "description": "The Granola tool: meeting notes and transcripts.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "higgsfield",
-      "source": "./tools/higgsfield",
+      "source": "./plugin-registry/higgsfield",
       "description": "The Higgsfield tool: AI images and video.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "infisical-docs",
-      "source": "./tools/infisical-docs",
+      "source": "./plugin-registry/infisical-docs",
       "description": "The Infisical docs tool.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "lucid",
-      "source": "./tools/lucid",
+      "source": "./plugin-registry/lucid",
       "description": "The Lucid tool: Lucidchart and Lucidspark diagrams.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "moodys",
-      "source": "./tools/moodys",
+      "source": "./plugin-registry/moodys",
       "description": "The Moody's tool: company and market data.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "openai-docs",
-      "source": "./tools/openai-docs",
+      "source": "./plugin-registry/openai-docs",
       "description": "The OpenAI developer docs tool.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "shopify",
-      "source": "./tools/shopify",
+      "source": "./plugin-registry/shopify",
       "description": "The Shopify tool: store setup.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "sketchup",
-      "source": "./tools/sketchup",
+      "source": "./plugin-registry/sketchup",
       "description": "The Trimble SketchUp tool: 3D models.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "slack",
-      "source": "./tools/slack",
+      "source": "./plugin-registry/slack",
       "description": "The Slack tool: channels, threads, and messages.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "tldraw",
-      "source": "./tools/tldraw",
+      "source": "./plugin-registry/tldraw",
       "description": "The tldraw tool: whiteboard drawings.",
       "strict": false,
       "mcpServers": "./mcp.json"

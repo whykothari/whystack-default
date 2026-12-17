@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hill climb"
+  short_description: "Fix and score toward a target until it is met or stops"
+policy:
+  allow_implicit_invocation: false

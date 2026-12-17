@@ -1,0 +1,8 @@
+# The marketing role. Each sub-role is a folder next to this one: a plugin of its own, with whole lists. It inherits nothing from this file.
+
+# The plugins that this mode turns on with the role: tools, and other roles or sub-roles.
+# whystack writes them as the dependencies of this mode in .claude-plugin/marketplace.json.
+inherit = ["apify", "canva", "dataforseo", "gmail", "google-calendar", "google-docs", "google-drive", "google-sheets", "google-slides", "granola", "higgsfield", "moodys", "shopify", "slack"]
+
+# The skills of this mode, by name in skill-registry/. whystack copies them into the plugin of this mode.
+skills = ["marketing", "logo", "cmo", "copywriter", "seo-analyst"]
