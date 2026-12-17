@@ -1,0 +1,12 @@
+source = "cursor/plugins/pstack/skills/ketchup"
+commit = "bc1443790cc980d0ea857663260a831299884508"
+pinned = 2026-12-01
+license = "MIT"
+author = "Lauren Tan"
+
+[[also]]
+source = "t3dotgg/tstack/skills/catch-up"
+commit = "b4260d887cf22bd26617cdf86847138577d46414"
+pinned = 2026-12-17
+license = "MIT"
+author = "Theo Browne"

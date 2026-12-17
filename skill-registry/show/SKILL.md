@@ -95,5 +95,5 @@ Always write at least one line, because a reply with only a picture can show as 
 `/show` draws one thing and stops. Other skills do these tasks:
 
 - `bro` says all your replies again as status cards.
-- `ketchup` tells me what changed in the chat and lists what waits on me.
+- `catch-up` gets me back into a chat: what the work is, where it stands, what changed, and what waits on me.
 - `teach` explains how and why a thing works, in depth.

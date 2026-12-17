@@ -1,0 +1,5 @@
+interface:
+  display_name: "Modernize"
+  short_description: "Check if an old PR still belongs, then rebase it"
+policy:
+  allow_implicit_invocation: false
