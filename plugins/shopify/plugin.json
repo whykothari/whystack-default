@@ -7,7 +7,7 @@
     "name": "whykothari",
     "url": "https://github.com/whykothari"
   },
-  "repository": "https://github.com/whykothari/whystack-default",
+  "repository": "https://github.com/whykothari/whystack-registry",
   "license": "MIT",
   "extensions": {
     "com.whykothari.whystack": {

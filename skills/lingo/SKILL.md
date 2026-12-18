@@ -34,7 +34,7 @@ Read `references/dictionaries/<slug>.md`. For a long file, read the sections tha
 - **No dictionary fits.** A dictionary fits when it has a shape for the deliverable or five or more of its terms apply. If none fits, do the rewrite from what practitioners in that field say, and mark it `(no dictionary)`. At the end, offer to build the dictionary.
 - **Build.** Build a new dictionary only on `/lingo` or when I ask. Follow `references/build-dictionary.md`, save the file, and add its row to `index.md`. A page that I name is one source. The build still needs the other sources that the guide asks for.
 
-A new or changed dictionary is an uncommitted change in `~/.agents`, which is the `whykothari/whystack-default` repo. Tell me about it in the final reply. Ask me before you commit it.
+A new or changed dictionary is an uncommitted change in `~/.agents`, which is the `whykothari/whystack-registry` repo. Tell me about it in the final reply. Ask me before you commit it.
 
 ## 3. Rewrite
 

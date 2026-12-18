@@ -1,3 +1,3 @@
-source = "whykothari/whystack-default/roles/engineering/skills/software-engineer"
+source = "whykothari/whystack-registry/roles/engineering/skills/software-engineer"
 license = "MIT"
 author = "whykothari"

@@ -6,7 +6,7 @@
     "name": "Yash Kothari"
   },
   "license": "MIT",
-  "repository": "https://github.com/whykothari/whystack-default",
+  "repository": "https://github.com/whykothari/whystack-registry",
   "extensions": {
     "com.whykothari.whystack": {
       "plugin-type": "mod"
