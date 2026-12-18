@@ -1,3 +1,3 @@
-source = "whykothari/whystack-default/roles/design/skills/ui-ux"
+source = "whykothari/whystack-registry/roles/design/skills/ui-ux"
 license = "MIT"
 author = "whykothari"

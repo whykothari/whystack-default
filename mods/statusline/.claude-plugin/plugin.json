@@ -1,0 +1,19 @@
+{
+  "name": "statusline",
+  "version": "0.1.0",
+  "description": "Shows the model, context use, rate limits, and cost in the Claude Code status line.",
+  "author": {
+    "name": "Yash Kothari"
+  },
+  "keywords": [
+    "mods",
+    "statusline"
+  ],
+  "repository": "https://github.com/whykothari/whystack-registry",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "mod"
+    }
+  }
+}

@@ -198,168 +198,168 @@
     },
     {
       "name": "pen-design",
-      "source": "./plugin-registry/pen-design",
+      "source": "./plugins/pen-design",
       "description": "The pen.dev tool: the pen-design skill to make .pen designs with the pen.dev CLI.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "apify",
-      "source": "./plugin-registry/apify",
+      "source": "./plugins/apify",
       "description": "The Apify tool: web scraping and automation actors.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "blender",
-      "source": "./plugin-registry/blender",
+      "source": "./plugins/blender",
       "description": "The Blender tool: the Blender Lab MCP server. It needs the MCP add-on in Blender.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "canva",
-      "source": "./plugin-registry/canva",
+      "source": "./plugins/canva",
       "description": "The Canva tool: designs, brand kits, and exports.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "context7",
-      "source": "./plugin-registry/context7",
+      "source": "./plugins/context7",
       "description": "The Context7 tool: current docs for code libraries.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "dataforseo",
-      "source": "./plugin-registry/dataforseo",
+      "source": "./plugins/dataforseo",
       "description": "The DataForSEO tool: search, keyword, and backlink data.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "excalidraw",
-      "source": "./plugin-registry/excalidraw",
+      "source": "./plugins/excalidraw",
       "description": "The Excalidraw tool: hand-drawn diagrams.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "figma",
-      "source": "./plugin-registry/figma",
+      "source": "./plugins/figma",
       "description": "The Figma tool: design files, components, and code from designs.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "gmail",
-      "source": "./plugin-registry/gmail",
+      "source": "./plugins/gmail",
       "description": "The Gmail tool: read, search, and draft email.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-calendar",
-      "source": "./plugin-registry/google-calendar",
+      "source": "./plugins/google-calendar",
       "description": "The Google Calendar tool: events and free time.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-docs",
-      "source": "./plugin-registry/google-docs",
+      "source": "./plugins/google-docs",
       "description": "The Google Docs tool: read and edit documents.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-drive",
-      "source": "./plugin-registry/google-drive",
+      "source": "./plugins/google-drive",
       "description": "The Google Drive tool: find and read files.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-sheets",
-      "source": "./plugin-registry/google-sheets",
+      "source": "./plugins/google-sheets",
       "description": "The Google Sheets tool: read and edit spreadsheets.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "google-slides",
-      "source": "./plugin-registry/google-slides",
+      "source": "./plugins/google-slides",
       "description": "The Google Slides tool: read and edit decks.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "granola",
-      "source": "./plugin-registry/granola",
+      "source": "./plugins/granola",
       "description": "The Granola tool: meeting notes and transcripts.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "higgsfield",
-      "source": "./plugin-registry/higgsfield",
+      "source": "./plugins/higgsfield",
       "description": "The Higgsfield tool: AI images and video.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "infisical-docs",
-      "source": "./plugin-registry/infisical-docs",
+      "source": "./plugins/infisical-docs",
       "description": "The Infisical docs tool.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "lucid",
-      "source": "./plugin-registry/lucid",
+      "source": "./plugins/lucid",
       "description": "The Lucid tool: Lucidchart and Lucidspark diagrams.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "moodys",
-      "source": "./plugin-registry/moodys",
+      "source": "./plugins/moodys",
       "description": "The Moody's tool: company and market data.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "openai-docs",
-      "source": "./plugin-registry/openai-docs",
+      "source": "./plugins/openai-docs",
       "description": "The OpenAI developer docs tool.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "shopify",
-      "source": "./plugin-registry/shopify",
+      "source": "./plugins/shopify",
       "description": "The Shopify tool: store setup.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "sketchup",
-      "source": "./plugin-registry/sketchup",
+      "source": "./plugins/sketchup",
       "description": "The Trimble SketchUp tool: 3D models.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "slack",
-      "source": "./plugin-registry/slack",
+      "source": "./plugins/slack",
       "description": "The Slack tool: channels, threads, and messages.",
       "strict": false,
       "mcpServers": "./mcp.json"
     },
     {
       "name": "tldraw",
-      "source": "./plugin-registry/tldraw",
+      "source": "./plugins/tldraw",
       "description": "The tldraw tool: whiteboard drawings.",
       "strict": false,
       "mcpServers": "./mcp.json"
@@ -408,6 +408,16 @@
       "name": "diagram-pane",
       "source": "./mods/diagram-pane",
       "description": "A side pane that pins every diagram Claude draws, keeps a live map of the work, and lets you go into boxes and change them"
+    },
+    {
+      "name": "privacy-guard",
+      "source": "./hooks/privacy-guard",
+      "description": "Checks outbound tool calls for private terms and secrets."
+    },
+    {
+      "name": "statusline",
+      "source": "./mods/statusline",
+      "description": "Shows the model, context use, rate limits, and cost in the Claude Code status line."
     }
   ],
   "renames": {

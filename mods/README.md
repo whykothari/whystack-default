@@ -13,6 +13,7 @@ My mods for Claude Code. Each folder is one plugin. The file `.claude-plugin/mar
 | [filetree](filetree) | A file tree pane with git status and lines changed. Files Claude reads, writes or commits shimmer. |
 | [helper-desk](helper-desk) | A task bar that fills as Claude's to-do list is done, and a Helpers pane with one card per subagent or Codex run. |
 | [replay-theater](replay-theater) | `/replay` steps through the file edits Claude made in the last turn, one diff at a time. |
+| [statusline](statusline) | Shows the model, context use, rate limits, and cost in the Claude Code status line. |
 
 ## Install
 

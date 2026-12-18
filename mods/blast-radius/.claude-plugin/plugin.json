@@ -10,7 +10,7 @@
     "safety",
     "git"
   ],
-  "repository": "https://github.com/whykothari/whystack-default",
+  "repository": "https://github.com/whykothari/whystack-registry",
   "license": "Apache-2.0",
   "extensions": {
     "com.whykothari.whystack": {

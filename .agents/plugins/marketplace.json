@@ -116,7 +116,7 @@
       "name": "pen-design",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/pen-design"
+        "path": "./plugins/pen-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -128,7 +128,7 @@
       "name": "apify",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/apify"
+        "path": "./plugins/apify"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -140,7 +140,7 @@
       "name": "blender",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/blender"
+        "path": "./plugins/blender"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -152,7 +152,7 @@
       "name": "canva",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/canva"
+        "path": "./plugins/canva"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -164,7 +164,7 @@
       "name": "context7",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/context7"
+        "path": "./plugins/context7"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -176,7 +176,7 @@
       "name": "dataforseo",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/dataforseo"
+        "path": "./plugins/dataforseo"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -188,7 +188,7 @@
       "name": "excalidraw",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/excalidraw"
+        "path": "./plugins/excalidraw"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -200,7 +200,7 @@
       "name": "figma",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/figma"
+        "path": "./plugins/figma"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -212,7 +212,7 @@
       "name": "gmail",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/gmail"
+        "path": "./plugins/gmail"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -224,7 +224,7 @@
       "name": "google-calendar",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/google-calendar"
+        "path": "./plugins/google-calendar"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -236,7 +236,7 @@
       "name": "google-docs",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/google-docs"
+        "path": "./plugins/google-docs"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -248,7 +248,7 @@
       "name": "google-drive",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/google-drive"
+        "path": "./plugins/google-drive"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -260,7 +260,7 @@
       "name": "google-sheets",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/google-sheets"
+        "path": "./plugins/google-sheets"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -272,7 +272,7 @@
       "name": "google-slides",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/google-slides"
+        "path": "./plugins/google-slides"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -284,7 +284,7 @@
       "name": "granola",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/granola"
+        "path": "./plugins/granola"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -296,7 +296,7 @@
       "name": "higgsfield",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/higgsfield"
+        "path": "./plugins/higgsfield"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -308,7 +308,7 @@
       "name": "infisical-docs",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/infisical-docs"
+        "path": "./plugins/infisical-docs"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -320,7 +320,7 @@
       "name": "lucid",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/lucid"
+        "path": "./plugins/lucid"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -332,7 +332,7 @@
       "name": "moodys",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/moodys"
+        "path": "./plugins/moodys"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -344,7 +344,7 @@
       "name": "openai-docs",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/openai-docs"
+        "path": "./plugins/openai-docs"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -356,7 +356,7 @@
       "name": "shopify",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/shopify"
+        "path": "./plugins/shopify"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -368,7 +368,7 @@
       "name": "sketchup",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/sketchup"
+        "path": "./plugins/sketchup"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -380,7 +380,7 @@
       "name": "slack",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/slack"
+        "path": "./plugins/slack"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -392,13 +392,25 @@
       "name": "tldraw",
       "source": {
         "source": "local",
-        "path": "./plugin-registry/tldraw"
+        "path": "./plugins/tldraw"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       },
       "category": "Design"
+    },
+    {
+      "name": "privacy-guard",
+      "source": {
+        "source": "local",
+        "path": "./hooks/privacy-guard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
     }
   ]
 }
