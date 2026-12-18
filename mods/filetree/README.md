@@ -51,7 +51,7 @@ See the [mods README](../README.md#install).
 
 ### Resizing the pane
 
-You can resize the pane with the mouse, or by setting custom `pane:grow` or `pane:shrink` keybindings in `keybindings.json`
+You can resize the pane with the mouse, or with custom keyboard shortcuts for `pane:grow` and `pane:shrink`.
 
 <p align="center">
   <img src="media/filetree-resize.gif" alt="Dragging the filetree pane edge to resize it" width="900">

@@ -1,0 +1,19 @@
+{
+  "name": "privacy-guard",
+  "version": "0.1.0",
+  "description": "Checks outbound tool calls for private terms and secrets.",
+  "author": {
+    "name": "Yash Kothari"
+  },
+  "keywords": [
+    "hooks",
+    "privacy-guard"
+  ],
+  "repository": "https://github.com/whykothari/whystack-registry",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.whykothari.whystack": {
+      "plugin-type": "hook"
+    }
+  }
+}

@@ -5,5 +5,5 @@
 # whystack writes them as the dependencies of this mode in .claude-plugin/marketplace.json.
 inherit = ["apify", "context7", "excalidraw", "figma", "gmail", "google-calendar", "google-docs", "google-drive", "google-sheets", "granola", "infisical-docs", "lucid", "openai-docs", "shopify", "slack", "tldraw"]
 
-# The skills of this mode, by name in skill-registry/. whystack copies them into the plugin of this mode.
+# The skills of this mode, by name in skills/. whystack copies them into the plugin of this mode.
 skills = ["benchmark-checklist", "blast-radius", "brainstorming", "delete-comment", "engineering", "git-guardrails-claude-code", "hill-climb", "pr", "research", "side-session-loop", "tdd", "technical-writing", "to-spec", "why-mode", "wizard", "software-engineer"]

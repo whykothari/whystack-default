@@ -1,3 +1,3 @@
 {
-  "paths": ["./skill-registry", "./plugin-registry"]
+  "paths": ["./skills", "./plugins"]
 }

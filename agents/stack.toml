@@ -116,6 +116,7 @@ onFailure = "block"
 "filetree@whystack" = false
 "helper-desk@whystack" = false
 "humanizer@humanizer" = false
+"privacy-guard@whystack" = false
 "pstack@cursor-plugins" = true
 "replay-theater@whystack" = false
 

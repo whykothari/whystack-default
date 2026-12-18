@@ -1,4 +1,4 @@
 # Core: every project gets it. Its lists add to the lists of each mode.
 
-# The core skills, by name in skill-registry/. whystack links them for the whole computer.
+# The core skills, by name in skills/. whystack links them for the whole computer.
 skills = ["automate-me", "bro", "correct", "eval", "find-skills", "grill-me", "grilling", "handoff", "how", "humanizer", "catch-up", "in-your-own-words", "lingo", "reflect", "show", "show-me-your-work", "teach", "unslop", "why"]
